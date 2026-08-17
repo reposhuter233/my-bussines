@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sandi Tampinongkol | Business Solutions</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome untuk Icon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            color: #333;
+        }
+        .hero-section {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1497366216548-37526070297c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80');
+            background-size: cover;
+            background-position: center;
+            height: 80vh;
+            display: flex;
+            align-items: center;
+            color: white;
+        }
+        .section-padding {
+            padding: 80px 0;
+        }
+        .contact-icon {
+            font-size: 2rem;
+            color: #0d6efd;
+            margin-bottom: 15px;
+        }
+        .social-links a {
+            font-size: 1.5rem;
+            margin-right: 15px;
+            color: #333;
+            transition: 0.3s;
+        }
+        .social-links a:hover {
+            color: #0d6efd;
+        }
+        .btn-primary {
+            padding: 12px 30px;
+            border-radius: 30px;
+            font-weight: 600;
+        }
+        footer {
+            background: #222;
+            color: white;
+            padding: 20px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">SANDI TAMPINONGKOL</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">Tentang Kami</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Kontak</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero-section">
+        <div class="container text-center">
+            <h1 class="display-3 fw-bold mb-4">Solusi Bisnis Terpercaya</h1>
+            <p class="lead mb-5">Membangun masa depan yang lebih baik dari jantung Balikpapan.</p>
+            <a href="https://wa.me/62895330483113" class="btn btn-primary btn-lg">Hubungi Kami</a>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="section-padding">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="About" class="img-fluid rounded shadow">
+                </div>
+                <div class="col-md-6">
+                    <h2 class="fw-bold mb-4">Tentang Sandi Tampinongkol</h2>
+                    <p>Kami adalah entitas bisnis yang berdedikasi untuk memberikan layanan terbaik di Balikpapan. Berlokasi strategis di pusat kota, kami siap membantu memenuhi kebutuhan bisnis dan profesional Anda dengan integritas dan kualitas tinggi.</p>
+                    <p>Fokus kami adalah kepuasan pelanggan dan membangun relasi jangka panjang yang saling menguntungkan.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section-padding bg-light">
+        <div class="container text-center">
+            <h2 class="fw-bold mb-5">Kontak Kami</h2>
+            <div class="row g-4">
+                <!-- Alamat -->
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm p-4">
+                        <i class="fas fa-map-marker-alt contact-icon"></i>
+                        <h5>Alamat</h5>
+                        <p>Jl. Jendral Sudirman, Balikpapan<br>Kalimantan Timur</p>
+                    </div>
+                </div>
+                <!-- WhatsApp -->
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm p-4">
+                        <i class="fab fa-whatsapp contact-icon"></i>
+                        <h5>Telepon / WA</h5>
+                        <p>0895330483113</p>
+                        <a href="https://wa.me/62895330483113" class="btn btn-outline-primary btn-sm">Kirim Pesan</a>
+                    </div>
+                </div>
+                <!-- Media Sosial -->
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm p-4">
+                        <i class="fas fa-share-alt contact-icon"></i>
+                        <h5>Media Sosial</h5>
+                        <div class="social-links mt-2">
+                            <a href="https://instagram.com/sandiandhka" target="_blank"><i class="fab fa-instagram"></i></a>
+                            <a href="https://www.linkedin.com/in/sandi-tampinongkol" target="_blank"><i class="fab fa-linkedin"></i></a>
+                        </div>
+                        <p class="mt-2 text-muted">@sandiandhka | @sandi tampinongkol</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container text-center">
+            <p class="mb-0">&copy; 2023 Sandi Tampinongkol. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
